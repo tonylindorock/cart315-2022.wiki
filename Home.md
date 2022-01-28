@@ -1,1 +1,1 @@
-# Welcome to the cart315-2022 wiki!
+# CART 315 Design Journals
