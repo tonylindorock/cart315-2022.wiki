@@ -6,6 +6,7 @@ Can I use the same method in Godot to build a similar FPS with a trigger system?
 - Implementing multiple cameras
 - Importing 3D models & textures
 - Using texture images for materials
+- Using assets from Unity Asset Store
 
 ## Questions
 1. Does the FPS controller feel good? Such as walking, jumping, falling, looking etc.
