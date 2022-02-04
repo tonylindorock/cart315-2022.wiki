@@ -1,11 +1,16 @@
-# Name
-Something will be written here.
+# Untitled
+This is just a test run.
 
 ## Design Hypothesis
-Something will be written here.
+Can I use the same method in Godot to build a similar FPS with a trigger system?
+- Implementing multiple cameras
+- Importing 3D models & textures
+- Using texture images for materials
 
 ## Questions
-Something will be written here.
+1. Does the FPS controller feel good? Such as walking, jumping, falling, looking etc.
+2. Do you prefer pressing a key to picking up items or not?
+3. Do you feel like Gordon Freeman for a second?
 
 ## Playtest Notes
 Something will be written here.
