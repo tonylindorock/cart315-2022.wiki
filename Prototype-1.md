@@ -7,12 +7,13 @@ Can I use the same method in Godot to build a similar FPS with a trigger system?
 - Importing 3D models & textures
 - Using texture images for materials
 - Using assets from Unity Asset Store
-- Adding SFX
+- Adding SFX, HDRI, and post-processing
 
 ## Questions
 1. Does the FPS controller feel good? Such as walking, jumping, falling, looking etc.
 2. Do you prefer pressing a key to pick up items or not?
-3. Do you feel like Gordon Freeman for a second?
+3. How do you find the environment?
+4. Do you feel like Gordon Freeman for a second?
 
 ## Playtest Notes
 Something will be written here.
