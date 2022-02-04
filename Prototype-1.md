@@ -21,6 +21,8 @@ Something will be written here.
 ## Reflection
 Something will be written here.
 
-## Credits
+***
+<h3 align="center"> Credits </h3>
+
     SFX
     https://www.youtube.com/watch?v=EUKcAo8AriM
