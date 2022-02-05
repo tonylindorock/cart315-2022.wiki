@@ -4,7 +4,7 @@ This is just a test run.
 ## Design Hypothesis
 Can I use the same method in Godot to build a similar FPS with a trigger system?
 - Implementing multiple cameras
-- Importing 3D models & textures
+- Importing 3D models & textures (The trees and crowbar are made by me)
 - Using texture images for materials
 - Using assets from Unity Asset Store
 - Adding SFX, HDRI, and post-processing
