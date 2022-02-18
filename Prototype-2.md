@@ -4,7 +4,14 @@
 ## Design hypothesis
 Dodge is a prototype for me to explore using Unity physics as a major part of the gameplay. Players will need to dodge different kinds of food rolling down from the ramp. Upon being hit, the player will be launched into the air. The platform is narrow, so there is a chance that players will fall into the abyss below.
 
-There should be chaos, randomness, madness, something unexpected. The gameplay is completely driven by randomness. 
+There should be chaos, randomness, madness, something unexpected. The gameplay is completely driven by randomness.
+
+### Tasks
+- Building a playground
+- Particle system
+- Making prefabs
+- Spawning objects
+- Gameplay physics
 
 ### Features
 - Simple, minimal environment
@@ -16,9 +23,11 @@ _Supposedly, there will be a progress bar indicating the health or time remainin
 
 ## Questions
 1. How long can you last on the platform? (The clock counter is on the top of the screen)
-2. Does this game remind you of other similar games?
-2. Did you encounter any issue that affected the experience during your gameplay?
-3. Do you have any suggection to make this game more engaging? Or is there any feature you would like to see?
+2. What do you feel about the difficulty?
+3. 
+4. Does this game remind you of other similar games?
+5. Did you encounter any issue that affected the experience during your gameplay?
+6. Do you have any suggection to make this game more engaging or challenging? Or is there any feature you would like to see?
 
 ***
 <h3 align="center"> Credits </h3>
