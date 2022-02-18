@@ -1,7 +1,7 @@
 # Dodge
 **Collect blue orbs and don't get hit!**
 
-## Design hypothesis
+## Design Hypothesis
 Dodge is a prototype for me to explore using Unity physics as a major part of the gameplay. Players will need to dodge different kinds of food rolling down from the ramp. Upon being hit, the player will be launched into the air. The platform is narrow, so there is a chance that players will fall into the abyss below.
 
 There should be chaos, randomness, madness, something unexpected. The gameplay is completely driven by randomness.
