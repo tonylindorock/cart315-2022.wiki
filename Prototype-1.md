@@ -34,6 +34,8 @@ Everyone has given positive feedback on the environment and props. The implement
 
 Surprisingly, no playtester has played any Half Life game. Some aspects in the prototype are inspired by the HL games. The music is also straight from HL 1. 
 
+The workflow in Unity is really different from Godot, such as shading, sound handling, event handling, and object creation. Though I did achieve a similar FPS with working a trigger system, there is still some aspects that are easier to do in Godot compared to Unity.
+
 ***
 <h3 align="center"> Credits </h3>
 
