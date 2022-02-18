@@ -23,11 +23,12 @@ _Supposedly, there will be a progress bar indicating the health or time remainin
 
 ## Questions
 1. How long can you last on the platform? (The clock counter is on the top of the screen)
-2. What do you feel about the difficulty?
-3. 
-4. Does this game remind you of other similar games?
-5. Did you encounter any issue that affected the experience during your gameplay?
-6. Do you have any suggection to make this game more engaging or challenging? Or is there any feature you would like to see?
+2. Did you encounter anything unexpected or surprising?
+3. What do you feel about the difficulty?
+4. What do you feel about the control?
+5. Does this game remind you of other similar games?
+6. Did you encounter any issue that affected the experience during your gameplay?
+7. Do you have any suggection to make this game more engaging or challenging? Or is there any feature you would like to see?
 
 ***
 <h3 align="center"> Credits </h3>
