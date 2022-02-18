@@ -8,10 +8,10 @@ There should be chaos, randomness, madness, something unexpected. The gameplay i
 
 ### Tasks
 - Building a playground
-- Particle system
+- Using Particle system
 - Making prefabs
 - Spawning objects
-- Gameplay physics
+- Coding gameplay physics
 
 ### Features
 - Simple, minimal environment
