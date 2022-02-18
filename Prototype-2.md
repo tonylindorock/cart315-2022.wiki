@@ -1,6 +1,19 @@
 # Dodge
-
+**Collect blue orbs and don't get hit!**
 
 ## Design hypothesis
+Dodge is a prototype for me to explore using Unity physics as a major part of the gameplay. Players will need to dodge different kinds of food rolling down from the ramp. Upon being hit, the player will be launched to the air. The platform is narrow, so there is a chance that players will fall into the abyss below.
+
+- Simple, minimal environment
+- Stylized models and particle effect
+- Responsive physics
+- Randomness
+
+_Supposedly, there will be a progress bar indicating the health or time remaining to collect the next orb. The feature is not yet implemented._
 
 ## Questions
+1. How long can you last on the platform? (The clock counter is on the top of the screen)
+2. Does this game remind you of other similar games?
+2. Did you encounter any issue that affected the experience during your gameplay?
+3. Do you have any suggection to make this game more engaging? Or is there any feature you would like to see?
+
