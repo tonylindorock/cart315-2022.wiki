@@ -81,3 +81,7 @@ Playtesters all gave very constructive suggestions. I think all of them could ma
 
     MODELS
     https://assetstore.unity.com/packages/3d/props/food/3d-props-adorable-foods-31249
+
+    HDRI
+    https://polyhaven.com/a/studio_small_08
+
