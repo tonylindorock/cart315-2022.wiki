@@ -6,8 +6,12 @@ I decided to focus on UI/GUI design for this prototype. It is my first prototype
 
 This prototype is about someone on a journey to nowhere but found themselves trapped on an endless highway surrounded by fog with no means to escape. Walking forward is the only option, maybe forever. Every 20 meters, you will find "your" thought floating in the air. Once a while, you will encounter two choices, waiting for you to pick by walking towards it.
 
+This prototype focuses on experience. It should provoke a feeling (it depends on the player).
+
 ### Features
 * Moody, mysterious environment
+* Silent-Hill-like fog effect
+* Endless map
 * Relaxing soundscape and ambient music
 * Typography embedded in the environment
 * Story driven
