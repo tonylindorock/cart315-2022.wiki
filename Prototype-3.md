@@ -1,5 +1,5 @@
-# The Journey
-**Lost in mist**
+# No End
+**This is my journey**
 
 ## Design Hypothesis
 I decided to focus on UI/GUI design for this prototype. It is my first prototype with a main menu and an open/end credit scene.
