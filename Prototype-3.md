@@ -19,7 +19,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 ## Questions
 1. What was your first impression? (of the main menu and/or when playing)
 2. Did you find the game boring? If so, why? If not, what makes it not boring?
-3. Do you like this purely narrative-driven approach or do you think I should add some puzzle-solving or something else?
+3. Do you like this purely narrative-driven approach or do you think I should add some puzzle-solving or parkour or something else?
 4. Were you satisfied with the ending? Did you wish the game was longer?
 5. Does the soundscape or the soundtrack fit in the game?
 6. Did you encounter any issue that affected the experience during your gameplay?
