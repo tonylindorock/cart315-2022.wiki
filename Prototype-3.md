@@ -24,7 +24,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 4. Were you satisfied with the ending? Did you wish the game was longer?
 5. Does the soundscape or the soundtrack fit in the game?
 6. Can you describe your mood or feeling when you were playing the game? What did it make you feel?
-7. What would you propose to add to the game to make it more engaging or interesting?
+7. What would you propose to add to the game to make it more engaging or refined?
 
 ***
 <h3 align="center"> Credits </h3>
