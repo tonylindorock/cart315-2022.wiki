@@ -23,7 +23,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 3. Do you like this purely narrative-driven approach or do you think I should add some puzzle-solving or parkour or something else?
 4. Were you satisfied with the ending? Did you wish the game was longer?
 5. Does the soundscape or the soundtrack fit in the game?
-6. Did you encounter any issue that affected the experience during your gameplay?
+6. Can you describe your mood or feeling when you were playing the game?
 7. What would you propose to add to the game to make it more engaging or interesting?
 
 ***
