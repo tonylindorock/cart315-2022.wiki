@@ -34,3 +34,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 
     MODEL
     https://sketchfab.com/3d-models/fiat-strada-lowpolycarchallenge-d18048a6f7f04dad84a704aea1c02c5b
+
+    TEXTURES
+    https://polyhaven.com/a/asphalt_02
+    https://polyhaven.com/a/brown_mud_leaves_01
