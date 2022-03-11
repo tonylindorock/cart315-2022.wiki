@@ -18,7 +18,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 * Experimental
 
 ## Questions
-1. What was your first impression? (from opening the game to playing it)
+1. What was your first impression? (from starting the game to playing it)
 2. Did you find the game boring? If so, why? If not, what makes it not boring?
 3. Do you like this purely narrative-driven approach or do you think I should add some puzzle-solving or parkour or something else?
 4. Were you satisfied with the ending? Did you wish the game was longer?
