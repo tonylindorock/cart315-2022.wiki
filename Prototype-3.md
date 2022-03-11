@@ -15,6 +15,7 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 * Relaxing soundscape and ambient music
 * Typography embedded in the environment
 * Story driven
+* Experimental
 
 ## Questions
 1. What was your first impression? (of the main menu and/or when playing)
