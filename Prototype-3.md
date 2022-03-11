@@ -38,3 +38,6 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
     TEXTURES
     https://polyhaven.com/a/asphalt_02
     https://polyhaven.com/a/brown_mud_leaves_01
+
+    HDRI
+    https://polyhaven.com/a/kloppenheim_04
