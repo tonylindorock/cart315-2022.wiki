@@ -50,6 +50,21 @@ Everyone felt differently. One thought of 90s angst but overdramatic. One player
 2. Dynamic typography
 3. More emphasis on ending
 
+### Reflection
+Playtesters all gave me different impressions they had whether when they opened up the game or when they were playing it. They all gave me expected responses. The fog and the looping of the map have this horror/scary and curious aspect. The fog effect was also inspired by Silent Hill 1. This prototype has a focus on UI so someone also reflected that the main menu was made with intention.
+
+I knew the game at some point would become repetitive, so I was wondering if everyone else would feel the same way. Unsurprisingly, some people felt the same though all of them did not think the game was boring but in a way that it was missing something else. I wanted to include some interactions in the beginning but I scrapped the idea. It looks like some interactions rather than walking is definitely needed.
+
+Though the whole game is a narrative-driven experience, its way to tell the story is limited since players are only told by the text floating in mid-air. More interactive objects and decors means more environmental storytelling which enriches the narrative experience, so I guess the next step will be to add more in the scene.
+
+I didn’t know how to end the story really. I thought of the fading to white ending only because it was the best I could do at the time. But I always like these fade out or rapidly cut endings because they are open and dramatic. Nevertheless, I wanted to hear other people’s opinions. Most people were okay with it though some of them wanted a more resolved ending like really reaching a goal or a place that is more physical rather than imaginative.
+
+I made the music and the ambient sound 2 years ago for an interactive fiction game. I didn’t get to finish it but I’ve made some soundtracks and soundscapes. I always wanted to use them but never had the chance until this prototype. The music I think is the one thing that truly influence how people perceives this game, and people liked it a lot. I think I should give it more attention by adding more SFX like footsteps in the future.
+
+I didn’t know what I’d get asking playtesters what they felt during the game. I expected everyone would be different even though I aimed for specific feelings, lonely and hopeful. The environment provokes the feeling of lonely, dread, and hopeless. The music is hopeful and optimistic. Of course, I think the playtesters inclined towards their own experience or interpretation of the story, so that’s probably why everyone was feeling differently.
+
+Most suggestions match what I wanted to improve in this prototype, such as better transition between maps, more interactivity, and a better ending. One person proposed dynamic typography with animations and other interactive aspects which I think would be a great way to elevate the visual experience.
+
 ***
 <h3 align="center"> Credits </h3>
 
