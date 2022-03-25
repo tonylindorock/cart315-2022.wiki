@@ -50,7 +50,7 @@ Everyone felt differently. One thought of 90s angst but overdramatic. One player
 2. Dynamic typography
 3. More emphasis on ending
 
-### Reflection
+## Reflection
 Playtesters all gave me different impressions they had whether when they opened up the game or when they were playing it. They all gave me expected responses. The fog and the looping of the map have this horror/scary and curious aspect. The fog effect was also inspired by Silent Hill 1. This prototype has a focus on UI so someone also reflected that the main menu was made with intention.
 
 I knew the game at some point would become repetitive, so I was wondering if everyone else would feel the same way. Unsurprisingly, some people felt the same though all of them did not think the game was boring but in a way that it was missing something else. I wanted to include some interactions in the beginning but I scrapped the idea. It looks like some interactions rather than walking is definitely needed.
