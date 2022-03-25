@@ -26,6 +26,30 @@ This prototype also focuses on experience. It should provoke a feeling (it depen
 6. Can you describe your mood or feeling when you were playing the game? What did it make you feel?
 7. What would you propose to add to the game to make it more engaging or refined?
 
+## Playtest Notes
+### First Impression
+Someone thought the fog reminded them of Silent Hill which I agree since I was aiming for a similar fog effect. One of them were curious about where the road would take them, and one was curious about the title screen. One person thought they would be playing a horror which I don’t blame since the aesthetic is closer to Silent Hill. One playtester agreed that I was focusing more on UI for this prototype. The live playtester thought it was a driving game.
+
+### Is it boring?
+Everyone thought it was not boring but half of them found it easily to get repetitive over time. Two players liked the narrative approach, and the other two liked the ambience and the environment. One person found it not very interactive.
+
+### Narrative or Something Else
+Most people thought more things should be added to the game, such as more narrative elements, object interactions, or decors in the scene.
+
+### Ending
+Most of people found the ending reasonable and open. Almost everyone would like the game to be slightly shorter or not too long. One person was expecting more from the ending.
+
+### Sounds
+Everyone likes the ambience and the music.
+
+### Mood
+Everyone felt differently. One thought of 90s angst but overdramatic. One player was feeling neutral but got excited over the interaction with the map. One felt it was hopeless but not wanting to give up. A playtester was reminded of themselves. At last, the live playtester felt it was lonely and reminiscing. 
+
+### Suggestions
+1. Adding more elements to the environment and more interaction options for players
+2. Dynamic typography
+3. More emphasis on ending
+
 ***
 <h3 align="center"> Credits </h3>
 
